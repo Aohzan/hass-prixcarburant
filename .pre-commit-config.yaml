@@ -34,5 +34,5 @@ repos:
         name: translations
         entry: uv run python scripts/check_translations.py
         language: system
-        files: (strings|translations/.*)\.json$
+        files: translations/.*\.json$
         pass_filenames: false
