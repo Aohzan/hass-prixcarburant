@@ -1,12 +1,15 @@
 # Intégration Prix Carburant pour Home-Assistant
 
+<!-- ha-marketplace:exclude-start -->
 ![GitHub release (with filter)](https://img.shields.io/github/v/release/aohzan/hass-prixcarburant) ![GitHub](https://img.shields.io/github/license/aohzan/hass-prixcarburant) [![Donate](https://img.shields.io/badge/$-support-ff69b4.svg?style=flat)](https://github.com/sponsors/Aohzan) [![Marketplace](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
+<!-- ha-marketplace:exclude-end -->
 
 This a _custom component_ for [Home Assistant](https://www.home-assistant.io/).
 The `prix_carburant` integration allows you to get information and prices from [gouv API](https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/table/).
 
 :exclamation: [README complet en français](README.fr.md) :fr: :exclamation:
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Marketplace
@@ -18,6 +21,7 @@ Settings > Marketplace > search for "Prix Carburant" > Install.
 ### Manually
 
 Copy the directory `prix_carburant` in `config/custom_components` of your Home-Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
@@ -40,6 +44,7 @@ sensor:
       - 34567890
 ```
 
+<!-- ha-marketplace:exclude-start -->
 ## Contributing
 
 ### Stations Data
@@ -55,6 +60,7 @@ A GitHub workflow will automatically validate the JSON structure and format. If 
 ### Commit messages
 
 When contributing to the codebase, please follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) format for commit messages. This helps maintain a clear and consistent commit history, and is used to automatically generate release notes.
+<!-- ha-marketplace:exclude-end -->
 
 ## Crédits
 
