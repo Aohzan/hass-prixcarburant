@@ -1,5 +1,7 @@
 {
   "name": "Prix Carburant",
   "country": "FR",
-  "homeassistant": "2026.11.0"
+  "homeassistant": "2026.11.0",
+  "zip_release": true,
+  "filename": "release.zip"
 }
