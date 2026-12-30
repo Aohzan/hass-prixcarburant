@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.29.1](https://github.com/Aohzan/hass-prixcarburant/compare/3.29.0...3.29.1) (2026-12-30)
+
+### Bug Fixes
+
+* install from the release archive ([#320](https://github.com/Aohzan/hass-prixcarburant/issues/320)) ([e48045e](https://github.com/Aohzan/hass-prixcarburant/commit/e48045eb086114265c773896f3146f552f0f874a))
+
 ## [3.29.0](https://github.com/Aohzan/hass-prixcarburant/compare/3.28.1...3.29.0) (2026-11-22)
 
 ### Features
